@@ -55,16 +55,16 @@
           <h1 class="text-light"><a href="index.html">Bhavesh Gharat</a></h1>
           <div class="social-links mt-3 text-center">
             <a
+              href="https://www.credly.com/users/bhavesh-gharat"
+              target="_blank"
+              class="credly"
+              ><i class="bx bxs-badge-check"></i
+            ></a>
+            <a
               href="https://www.linkedin.com/in/bhavesh-gharat-27833a293/"
               target="_blank"
               class="linkedin"
               ><i class="bx bxl-linkedin"></i
-            ></a>
-            <a
-              href="https://x.com/BhaveshGharat07"
-              target="_blank"
-              class="twitter"
-              ><i class="bx bxl-twitter"></i
             ></a>
             <a
               href="https://www.facebook.com/bhavesh.gharat"
@@ -220,7 +220,7 @@
       <!-- End About Section -->
 
       <!-- ======= Skills Section ======= -->
-      <section id="skills" class="skills section-bg">
+      <section id="skills" class="services skills section-bg">
         <div class="container">
           <div class="section-title">
             <h2>Skills</h2>
@@ -344,11 +344,8 @@
             </div>
           </div>
         </div>
-      </section>
-      <!-- End Skills Section -->
 
-      <!-- ======= Skills Sources Section ======= -->
-      <section class="services skill-sources">
+        <br />
         <div class="container">
           <div class="section-title">
             <h2>My Skill Sources</h2>
@@ -442,6 +439,84 @@
                 Gained practical insights through engaging and easy-to-follow
                 programming and tech tutorials.
               </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="card text-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-header">
+              <ul
+                class="nav nav-tabs card-header-tabs"
+                id="myTab"
+                role="tablist"
+              >
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link active"
+                    id="badges-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#badges"
+                    type="button"
+                    role="tab"
+                    aria-controls="badges"
+                    aria-selected="true"
+                  >
+                    Badges
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link"
+                    id="certificates-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#certificates"
+                    type="button"
+                    role="tab"
+                    aria-controls="certificates"
+                    aria-selected="false"
+                  >
+                    Certificates
+                  </button>
+                </li>
+              </ul>
+            </div>
+            <div class="card-body tab-content" id="myTabContent">
+              <div
+                class="tab-pane fade show active"
+                id="badges"
+                role="tabpanel"
+                aria-labelledby="badges-tab"
+              >
+                <div
+                  data-iframe-width="200"
+                  data-iframe-height="270"
+                  data-share-badge-id="5207b2d8-78a1-47be-8985-ff891f6e1ad6"
+                  data-share-badge-host="https://www.credly.com"
+                ></div>
+
+                <div
+                  data-iframe-width="200"
+                  data-iframe-height="270"
+                  data-share-badge-id="725ab1a6-6b30-4a28-a58f-52bfc6b28b73"
+                  data-share-badge-host="https://www.credly.com"
+                ></div>
+                <div
+                  data-iframe-width="200"
+                  data-iframe-height="270"
+                  data-share-badge-id="eee16556-1a51-4861-a663-3ee3b2824ec3"
+                  data-share-badge-host="https://www.credly.com"
+                ></div>
+              </div>
+
+              <div
+                class="tab-pane fade"
+                id="certificates"
+                role="tabpanel"
+                aria-labelledby="certificates-tab"
+              >
+                <!-- certificates will be loaded dynamically -->
+              </div>
             </div>
           </div>
         </div>
@@ -1050,12 +1125,11 @@
 
             <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
               <form
-              method="post"
-              role="form"
-              class="php-email-form"
-              onsubmit="return handleContactFormSubmit(event)"
+                method="post"
+                role="form"
+                class="php-email-form"
+                onsubmit="return handleContactFormSubmit(event)"
               >
-              <div class="row">
                 <div class="form-group">
                   <label for="name">Your Name</label>
                   <input
@@ -1073,7 +1147,7 @@
                       type="text"
                       name="contact"
                       class="form-control"
-                      id="contact" 
+                      id="contact"
                     />
                   </div>
                   <div class="form-group col-md-6">
@@ -1082,7 +1156,7 @@
                       type="email"
                       class="form-control"
                       name="email"
-                      id="email" 
+                      id="email"
                     />
                   </div>
                 </div>
@@ -1136,8 +1210,14 @@
     <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
     <script src="assets/vendor/typed.js/typed.umd.js"></script>
     <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script
+      type="text/javascript"
+      async
+      src="//cdn.credly.com/assets/utilities/embed.js"
+    ></script>
 
     <!-- Template Main JS File -->
+    <script src="assets/js/data.js"></script>
     <script src="assets/js/main.js"></script>
   </body>
 </html>

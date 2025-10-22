@@ -5,6 +5,42 @@
  * Author: BootstrapMade.com
  * License: https://bootstrapmade.com/license/
  */
+
+// Helper function for loading certificates data
+function loadCertificates() {
+  const certificatesContainer = document.getElementById("certificates");
+  if (certificatesContainer && certificatesData) {
+    certificatesContainer.innerHTML = "";
+    certificatesData.forEach((cert) => {
+      const certItem = document.createElement("div");
+      certItem.classList.add("card", `text-${cert.text}`, `bg-${cert.bg}`, "mb-3");
+      certItem.style.maxWidth = "15rem";
+      certItem.style.display = "inline-block";
+      certItem.style.margin = "10px";
+
+      certItem.innerHTML = `
+        <div class="card-header">${cert.title}</div>
+        <div class="card-body">
+          <h5 class="card-title">${cert.subTitle}</h5>
+          <p class="card-text">${cert.description}</p>
+        </div>
+        ${
+          cert.certificateURL
+            ? `<a href="${cert.certificateURL}" data-gallery="certificateGallery" class="certificate-lightbox text-${cert.text}" title="View Certificate">
+                 <i class="bx bx-show"></i>
+               </a>`
+            : ""
+        }
+      `;
+
+      certificatesContainer.appendChild(certItem);
+    });
+  }
+}
+
+loadCertificates();
+
+
 (function () {
   "use strict";
 
@@ -209,6 +245,13 @@
   });
 
   /**
+   * Initiate cetificate lightbox
+   */
+  const certificateLightbox = GLightbox({
+    selector: ".certificate-lightbox",
+  });
+
+  /**
    * Portfolio details slider
    */
   new Swiper(".portfolio-details-slider", {
@@ -272,6 +315,7 @@
   new PureCounter();
 })();
 
+// Helper function to handle contact form submission
 const handleContactFormSubmit = async (e) => {
   e.preventDefault();
 
@@ -329,37 +373,4 @@ function displayError(form, message) {
   }
 }
 
-// const handleContactFormSubmit = async (e) => {
-//   e.preventDefault();
 
-//   const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwR5vCeTMlwMCg9JztYb9jvrPp2_F4h2NOcuMkv71K8tZD7xpYee-DMTjTsvYchfAH6mA/exec";
-//   const SECRET_TOKEN = "the_random_secret_here_1234567";
-
-//   const fd = new FormData(e.target);
-//   const payload = Object.fromEntries(fd.entries());
-//   payload.token = SECRET_TOKEN;
-
-//   // Convert to application/x-www-form-urlencoded
-//   const body = new URLSearchParams(payload).toString();
-
-//   try {
-//     const res = await fetch(WEB_APP_URL, {
-//       method: "POST",
-//       headers: {
-//         "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"
-//       },
-//       body
-//     });
-
-//     const json = await res.json();
-//     if (json.status === "success") {
-//       alert("Thanks — your enquiry has been submitted!");
-//       e.target.reset();
-//     } else {
-//       alert("Submission failed: " + (json.message || "Unknown error"));
-//     }
-//   } catch (err) {
-//     console.error(err);
-//     alert("Network error: " + err.message);
-//   }
-// };
